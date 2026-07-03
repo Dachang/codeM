@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
-import { MulticaLanding } from "@/features/landing/components/multica-landing";
+import { DesignerPortfolioLanding } from "@/features/landing/components/designer-portfolio-landing";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Multica — Project Management for Human + Agent Teams",
+    absolute: "张怡璐 — UI/UX Designer Portfolio",
   },
   description:
-    "Open-source platform that turns coding agents into real teammates. Assign tasks, track progress, compound skills.",
+    "UI/UX designer portfolio for Yilu Zhang, featuring product design work across Kuaishou, China Telecom, and the launched balcony gardening app 种一盆菜.",
   openGraph: {
-    title: "Multica — Project Management for Human + Agent Teams",
+    title: "张怡璐 — UI/UX Designer Portfolio",
     description:
-      "Manage your human + agent workforce in one place.",
+      "Product design, SaaS UX, motion, research, and shipped mobile app work.",
     url: "/",
   },
   alternates: {
@@ -19,5 +19,5 @@ export const metadata: Metadata = {
 };
 
 export default function LandingPage() {
-  return <MulticaLanding />;
+  return <DesignerPortfolioLanding />;
 }
